@@ -2,42 +2,42 @@
 ## last 7 days
 |noarch | linux-64 | osx-64 | linux-aarch64 | osx-arm64 | 
 |-|-|-|-|-|
-|('bioconductor-biocgenerics', 3824) |('htslib', 11268) |('pysam', 5490) |('pysam', 2616) |('pysam', 2344) |
-|('bioconductor-summarizedexperiment', 3431) |('samtools', 11150) |('meme', 2448) |('diamond', 1176) |('diamond', 1293) |
-|('bioconductor-matrixgenerics', 3387) |('pysam', 8280) |('last', 2274) |('pybigwig', 720) |('pybigwig', 1173) |
-|('snakemake-minimal', 3039) |('bcftools', 3957) |('bowtie2', 1567) |('last', 705) |('htslib', 813) |
-|('perl-json', 2819) |('abundancebin', 3663) |('diamond', 1524) |('hyphy', 703) |('samtools', 779) |
-|('perl-types-serialiser', 2753) |('bioconductor-s4vectors', 3429) |('htslib', 1331) |('htslib', 692) |('last', 702) |
-|('bioconductor-genomeinfodb', 2711) |('bioconductor-iranges', 3398) |('samtools', 1296) |('salmon', 539) |('salmon', 653) |
-|('perl-archive-tar', 2613) |('bioconductor-biobase', 3341) |('bcftools', 1056) |('samtools', 510) |('hyphy', 484) |
-|('bioconductor-genomeinfodbdata', 2564) |('bioconductor-xvector', 3323) |('hyphy', 989) |('sepp', 476) |('bcftools', 464) |
+|('pybiolib', 1796) |('samtools', 1908) |('cyvcf2', 726) |('harpy', 110) |('coot-headless', 97) |
+|('snakemake', 1469) |('abundancebin', 1510) |('snakemake', 547) |('pyhmmer', 105) |('cyvcf2', 87) |
+|('snakemake-minimal', 918) |('pybigwig', 797) |('varlociraptor', 513) |('cyvcf2', 98) |('zol', 73) |
+|('pango-designation', 640) |('bamtools', 592) |('hyphy', 512) |('gseapy', 95) |('pyjess', 73) |
+|('augur', 637) |('fastp', 513) |('nextclade', 507) |('jcvi', 88) |('pyhmmer', 73) |
+|('ipyrad', 624) |('cyvcf2', 459) |('bcbio-nextgen', 495) |('coot-headless', 88) |('pybwa', 72) |
+|('mugsy', 588) |('pysam', 450) |('pysam', 482) |('zol', 88) |('pysam', 64) |
+|('oakvar', 547) |('crispritz', 428) |('fwdpy11', 477) |('dysgu', 80) |('gseapy', 63) |
+|('pyranges', 513) |('annonars', 417) |('pyhmmer', 474) |('skder', 80) |('python-ferro-hgvs', 60) |
 # First 10 missing packages in linux-aarch64 by linux-x86_64 rank
 ## last 7 days
 
 | Package | Downloads |
 | - | - |
-| express | 862 | 
-| genenotebook | 617 | 
-| genoboo | 463 | 
-| unifrac | 222 | 
-| pbmm2 | 222 | 
-| unifrac-binaries | 209 | 
-| mentalist | 143 | 
-| sawfish | 122 | 
-| glimpse-bio | 120 | 
-| ngless | 116 | 
+| ngless | 180 | 
+| mentalist | 157 | 
+| earlgrey | 147 | 
+| sawfish | 145 | 
+| shorah | 140 | 
+| hatchet | 119 | 
+| rosella | 109 | 
+| lorikeet-genome | 105 | 
+| graphaligner | 101 | 
+| duphold | 98 | 
 # First 10 missing packages in osx-arm64 by osx-64 rank
 ## last 7 days
 
 | Package | Downloads |
 | - | - |
-| genenotebook | 756 | 
-| genoboo | 538 | 
-| fwdpy11 | 284 | 
-| jcvi | 224 | 
-| hatchet | 207 | 
-| treesapp | 139 | 
-| mapcaller | 136 | 
-| medicc2 | 110 | 
-| mgkit | 106 | 
-| bioconductor-methylkit | 105 | 
+| fwdpy11 | 477 | 
+| jcvi | 360 | 
+| hatchet | 321 | 
+| treesapp | 189 | 
+| medicc2 | 165 | 
+| genenotebook | 165 | 
+| mgkit | 157 | 
+| shorah | 154 | 
+| bioconductor-methylkit | 136 | 
+| cdna_cupcake | 130 | 
