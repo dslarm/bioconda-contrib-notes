@@ -2,28 +2,28 @@
 ## last 7 days
 |noarch | linux-64 | osx-64 | linux-aarch64 | osx-arm64 | 
 |-|-|-|-|-|
-|('pybiolib', 1796) |('samtools', 1908) |('cyvcf2', 726) |('harpy', 110) |('coot-headless', 97) |
-|('snakemake', 1469) |('abundancebin', 1510) |('snakemake', 547) |('pyhmmer', 105) |('cyvcf2', 87) |
-|('snakemake-minimal', 918) |('pybigwig', 797) |('varlociraptor', 513) |('cyvcf2', 98) |('zol', 73) |
-|('pango-designation', 640) |('bamtools', 592) |('hyphy', 512) |('gseapy', 95) |('pyjess', 73) |
-|('augur', 637) |('fastp', 513) |('nextclade', 507) |('jcvi', 88) |('pyhmmer', 73) |
-|('ipyrad', 624) |('cyvcf2', 459) |('bcbio-nextgen', 495) |('coot-headless', 88) |('pybwa', 72) |
-|('mugsy', 588) |('pysam', 450) |('pysam', 482) |('zol', 88) |('pysam', 64) |
-|('oakvar', 547) |('crispritz', 428) |('fwdpy11', 477) |('dysgu', 80) |('gseapy', 63) |
-|('pyranges', 513) |('annonars', 417) |('pyhmmer', 474) |('skder', 80) |('python-ferro-hgvs', 60) |
+|('pybiolib', 1766) |('samtools', 1845) |('cyvcf2', 826) |('harpy', 152) |('coot-headless', 94) |
+|('snakemake', 1492) |('abundancebin', 1115) |('pysam', 633) |('cyvcf2', 113) |('cyvcf2', 92) |
+|('snakemake-minimal', 1029) |('usearch', 978) |('snakemake', 564) |('dysgu', 106) |('pysam', 85) |
+|('pango-designation', 663) |('pybigwig', 803) |('bcbio-nextgen', 548) |('pyhmmer', 105) |('zol', 74) |
+|('ipyrad', 645) |('pysam', 624) |('hyphy', 523) |('jcvi', 101) |('pyjess', 74) |
+|('augur', 627) |('cyvcf2', 571) |('nextclade', 514) |('pysam', 95) |('pyhmmer', 74) |
+|('oakvar', 569) |('bamtools', 554) |('varlociraptor', 502) |('pyrodigal', 95) |('pybwa', 72) |
+|('mugsy', 550) |('fastp', 534) |('fwdpy11', 485) |('gseapy', 95) |('gseapy', 63) |
+|('pyranges', 528) |('harpy', 452) |('viennarna', 480) |('zol', 94) |('oxbow', 62) |
 # First 10 missing packages in linux-aarch64 by linux-x86_64 rank
 ## last 7 days
 
 | Package | Downloads |
 | - | - |
 | ngless | 180 | 
+| shorah | 157 | 
 | mentalist | 157 | 
+| sawfish | 152 | 
 | earlgrey | 147 | 
-| sawfish | 145 | 
-| shorah | 140 | 
-| hatchet | 119 | 
+| hatchet | 137 | 
 | rosella | 109 | 
-| lorikeet-genome | 105 | 
+| lorikeet-genome | 104 | 
 | graphaligner | 101 | 
 | duphold | 98 | 
 # First 10 missing packages in osx-arm64 by osx-64 rank
@@ -31,13 +31,13 @@
 
 | Package | Downloads |
 | - | - |
-| fwdpy11 | 477 | 
-| jcvi | 360 | 
-| hatchet | 321 | 
-| treesapp | 189 | 
-| medicc2 | 165 | 
+| fwdpy11 | 485 | 
+| jcvi | 373 | 
+| hatchet | 339 | 
+| treesapp | 185 | 
+| medicc2 | 167 | 
+| shorah | 166 | 
 | genenotebook | 165 | 
 | mgkit | 157 | 
-| shorah | 154 | 
-| bioconductor-methylkit | 136 | 
-| cdna_cupcake | 130 | 
+| cdna_cupcake | 143 | 
+| bioconductor-methylkit | 138 | 
