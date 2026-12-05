@@ -2,42 +2,42 @@
 ## last 7 days
 |noarch | linux-64 | osx-64 | linux-aarch64 | osx-arm64 | 
 |-|-|-|-|-|
-|('pybiolib', 1766) |('samtools', 1845) |('cyvcf2', 826) |('harpy', 152) |('coot-headless', 94) |
-|('snakemake', 1492) |('abundancebin', 1115) |('pysam', 633) |('cyvcf2', 113) |('cyvcf2', 92) |
-|('snakemake-minimal', 1029) |('usearch', 978) |('snakemake', 564) |('dysgu', 106) |('pysam', 85) |
-|('pango-designation', 663) |('pybigwig', 803) |('bcbio-nextgen', 548) |('pyhmmer', 105) |('zol', 74) |
-|('ipyrad', 645) |('pysam', 624) |('hyphy', 523) |('jcvi', 101) |('pyjess', 74) |
-|('augur', 627) |('cyvcf2', 571) |('nextclade', 514) |('pysam', 95) |('pyhmmer', 74) |
-|('oakvar', 569) |('bamtools', 554) |('varlociraptor', 502) |('pyrodigal', 95) |('pybwa', 72) |
-|('mugsy', 550) |('fastp', 534) |('fwdpy11', 485) |('gseapy', 95) |('gseapy', 63) |
-|('pyranges', 528) |('harpy', 452) |('viennarna', 480) |('zol', 94) |('oxbow', 62) |
+|('snakemake', 3396) |('pysam', 8048) |('pysam', 5346) |('pysam', 2032) |('pysam', 1835) |
+|('snakemake-minimal', 2823) |('samtools', 6519) |('meme', 2133) |('diamond', 874) |('diamond', 881) |
+|('dxpy', 1982) |('htslib', 5554) |('cyvcf2', 2023) |('pybigwig', 540) |('pybigwig', 746) |
+|('pybiolib', 1746) |('bowtie2', 3267) |('last', 1758) |('last', 520) |('salmon', 568) |
+|('snakemake-interface-common', 1733) |('bcftools', 2874) |('bowtie2', 1613) |('hyphy', 517) |('last', 505) |
+|('bioconductor-biocgenerics', 1645) |('bedtools', 2778) |('diamond', 1343) |('salmon', 490) |('htslib', 470) |
+|('picard', 1629) |('pybigwig', 2761) |('samtools', 1145) |('htslib', 477) |('samtools', 439) |
+|('snakemake-interface-executor-plugins', 1532) |('meme', 2402) |('pybedtools', 1121) |('sepp', 381) |('hyphy', 405) |
+|('snakemake-interface-storage-plugins', 1499) |('pybedtools', 2348) |('htslib', 1113) |('lib-pod5', 372) |('lib-pod5', 341) |
 # First 10 missing packages in linux-aarch64 by linux-x86_64 rank
 ## last 7 days
 
 | Package | Downloads |
 | - | - |
-| ngless | 180 | 
-| shorah | 157 | 
-| mentalist | 157 | 
-| sawfish | 152 | 
-| earlgrey | 147 | 
-| hatchet | 137 | 
-| rosella | 109 | 
-| lorikeet-genome | 104 | 
-| graphaligner | 101 | 
-| duphold | 98 | 
+| pbtk | 1184 | 
+| lima | 875 | 
+| genenotebook | 462 | 
+| hatchet | 402 | 
+| genoboo | 345 | 
+| ngless | 265 | 
+| unifrac | 217 | 
+| coinfinder | 205 | 
+| mentalist | 193 | 
+| pbmm2 | 191 | 
 # First 10 missing packages in osx-arm64 by osx-64 rank
 ## last 7 days
 
 | Package | Downloads |
 | - | - |
-| fwdpy11 | 485 | 
-| jcvi | 373 | 
-| hatchet | 339 | 
-| treesapp | 185 | 
-| medicc2 | 167 | 
-| shorah | 166 | 
-| genenotebook | 165 | 
-| mgkit | 157 | 
-| cdna_cupcake | 143 | 
-| bioconductor-methylkit | 138 | 
+| fwdpy11 | 909 | 
+| genenotebook | 617 | 
+| hatchet | 606 | 
+| genoboo | 421 | 
+| jcvi | 403 | 
+| phyloacc | 274 | 
+| nmrglue | 217 | 
+| idr | 202 | 
+| coinfinder | 201 | 
+| bioconductor-methylkit | 199 | 
