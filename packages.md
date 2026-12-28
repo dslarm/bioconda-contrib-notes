@@ -2,42 +2,42 @@
 ## last 7 days
 |linux-64 | osx-64 | noarch | linux-aarch64 | osx-arm64 | 
 |-|-|-|-|-|
-|('pysam', 102948) |('pysam', 73030) |('bioconductor-biocgenerics', 42773) |('pysam', 35104) |('pysam', 30080) |
-|('htslib', 97257) |('last', 31276) |('perl-json', 33613) |('diamond', 16074) |('diamond', 15515) |
-|('samtools', 87784) |('meme', 30552) |('bioconductor-summarizedexperiment', 33025) |('last', 10409) |('pybigwig', 12692) |
-|('bcftools', 42391) |('bowtie2', 19156) |('bioconductor-matrixgenerics', 32995) |('hyphy', 9113) |('last', 9791) |
-|('bioconductor-s4vectors', 40734) |('diamond', 18347) |('perl-types-serialiser', 30731) |('pybigwig', 8941) |('salmon', 9102) |
-|('bioconductor-iranges', 40210) |('bcftools', 13621) |('perl-archive-tar', 29012) |('salmon', 7808) |('htslib', 6480) |
-|('diamond', 39512) |('htslib', 13594) |('perl-list-moreutils', 28678) |('htslib', 7214) |('samtools', 6446) |
-|('bowtie2', 38550) |('samtools', 12398) |('perl-io-zlib', 27665) |('lib-pod5', 6499) |('hyphy', 6304) |
-|('bioconductor-xvector', 38321) |('pybedtools', 10209) |('bioconductor-seqinfo', 22823) |('sepp', 6311) |('lib-pod5', 5565) |
+|('pysam', 103405) |('pysam', 72779) |('bioconductor-biocgenerics', 41522) |('pysam', 34927) |('pysam', 30197) |
+|('htslib', 95717) |('last', 31154) |('perl-json', 32955) |('diamond', 15950) |('diamond', 15419) |
+|('samtools', 86826) |('meme', 30684) |('bioconductor-matrixgenerics', 32006) |('last', 10220) |('pybigwig', 12764) |
+|('bcftools', 40863) |('bowtie2', 18850) |('bioconductor-summarizedexperiment', 31990) |('hyphy', 8941) |('last', 9731) |
+|('bioconductor-s4vectors', 39503) |('diamond', 17984) |('perl-types-serialiser', 30109) |('pybigwig', 8840) |('salmon', 9166) |
+|('bioconductor-iranges', 39007) |('htslib', 13559) |('perl-archive-tar', 28323) |('salmon', 7736) |('htslib', 6603) |
+|('diamond', 38501) |('bcftools', 13380) |('perl-list-moreutils', 27974) |('htslib', 7201) |('samtools', 6573) |
+|('bowtie2', 37665) |('samtools', 12410) |('perl-io-zlib', 26987) |('lib-pod5', 6316) |('hyphy', 6312) |
+|('bioconductor-xvector', 37135) |('pybedtools', 10190) |('bioconductor-seqinfo', 22394) |('sepp', 6289) |('lib-pod5', 5531) |
 # First 10 missing packages in linux-aarch64 by linux-x86_64 rank
 ## last 7 days
 
 | Package | Downloads |
 | - | - |
-| genenotebook | 7910 | 
-| genoboo | 6192 | 
-| pbtk | 2373 | 
-| lima | 1653 | 
-| heasoft | 1126 | 
-| crispresso | 952 | 
-| unifrac | 873 | 
-| mentalist | 820 | 
-| cenmap | 752 | 
-| pbmm2 | 736 | 
+| genenotebook | 7943 | 
+| genoboo | 6186 | 
+| pbtk | 2185 | 
+| lima | 1552 | 
+| heasoft | 1215 | 
+| unifrac | 949 | 
+| crispresso | 935 | 
+| mentalist | 827 | 
+| pbmm2 | 729 | 
+| cenmap | 723 | 
 # First 10 missing packages in osx-arm64 by osx-64 rank
 ## last 7 days
 
 | Package | Downloads |
 | - | - |
-| genenotebook | 8604 | 
-| genoboo | 6543 | 
-| r-nozzle | 360 | 
-| nextgenmap | 357 | 
-| r-lambda | 354 | 
-| fwdpy11 | 197 | 
-| phyloacc | 190 | 
-| hatchet | 190 | 
-| scicone | 136 | 
-| jcvi | 134 | 
+| genenotebook | 8528 | 
+| genoboo | 6528 | 
+| r-nozzle | 359 | 
+| nextgenmap | 358 | 
+| r-lambda | 353 | 
+| pygrgl | 121 | 
+| fwdpy11 | 118 | 
+| shorah | 115 | 
+| phyloacc | 107 | 
+| perl-gd | 99 | 
